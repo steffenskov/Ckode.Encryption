@@ -1,3 +1,10 @@
+# Archived
+
+This project has been archived in favor of the more modern [Cryptography.Wrappers](https://github.com/steffenskov/Cryptography.Wrappers).
+
+
+
+
 # Ckode.Encryption
 
 Ckode.Encryption is a small collection of simplified wrappers for common encryption algorithms.
